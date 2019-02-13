@@ -37,58 +37,58 @@ As a borrower, I want to specify a set of keywords, and search for all books tha
 As a borrower, I want search results to show each book not currently accepted or borrowed with its description, owner username, and status. **Story Points: 1**
 
 **US 04.01.01:** 
-As a borrower, I want to request a book that is not currently accepted or borrowed. **Story Points: 1**
+As a borrower, I want to request a book that is not currently accepted or borrowed, so that I can express my interest in borrowing the book. **Story Points: 1**
 
 **US 04.02.01:** 
-As a borrower, I want to view a list of books I have requested, each book with its description, and owner username. **Story Points: 2**
+As a borrower, I want to view a list of books I have requested, each book with its description, and owner username, so that I can be reminded of what books I have requested, and from whom, to help prevent unintentional duplicate requests. **Story Points: 2**
 
 **US 04.03.01:** 
-As an owner, I want to be notified of a request.  **Story Points: 3**
+As an owner, I want to be notified of a request, so that I do not need to continually check the requests to see if I need to accept/reject one or not.  **Story Points: 3**
 
 **US 04.04.01:** 
-As an owner, I want to view all the requests on one of my books. **Story Points: 1**
+As an owner, I want to view all the requests on one of my books, so that I can choose to lend the book to whomever I choose. **Story Points: 1**
 
 **US 05.01.01:** 
-As an owner, I want to accept a request on one of my books. (Any other requests are declined.) **Story Points: 1**
+As an owner, I want to accept a request on one of my books, so that I can lend out the book to another user. (Any other requests are declined.) **Story Points: 1**
 
 **US 05.02.01:** 
-As an owner, I want to decline a request on one of my books. **Story Points: 1**
+As an owner, I want to decline a request on one of my books, so that I am able to not lend my book to a user for whatever reason. **Story Points: 1**
 
 **US 05.03.01:** 
-As a borrower, I want to be notified of an accepted request. **Story Points: 2**
+As a borrower, I want to be notified of an accepted request, so that I know that I am going to be able to borrow that book. **Story Points: 2**
 
 **US 05.04.01:** 
-As a borrower, I want to view a list of books I have requested that are accepted, each book with its description, and owner username. **Story Points: 2**
+As a borrower, I want to view a list of books I have requested that are accepted, each book with its description, and owner username, so that I know what books I am going to borrow, and from whom. **Story Points: 2**
 
 **US 06.01.01:** 
-As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book as borrowed. **Story Points: 8**
+As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book as borrowed, so that I am able to correctly identify the book I am loaning with a minimum amount of effort. **Story Points: 8**
 
 **US 06.02.01:** 
-As a borrower, I want to receive an accepted book by scanning the book ISBN code to confirm I have borrowed it.  **Story Points: 8**
+As a borrower, I want to receive an accepted book by scanning the book ISBN code to confirm I have borrowed it, so that I am able to confirm the transfer of the correct book with a minimum amount of effort.  **Story Points: 8**
 
 **US 06.03.01:** 
-As a borrower, I want to view a list of books I am borrowing, each book with its description and owner username. **Story Points: 2**
+As a borrower, I want to view a list of books I am borrowing, each book with its description and owner username, so that I know what books I will (eventually) need to return, and to whom. **Story Points: 2**
 
 **US 07.01.01:** 
-As a borrower, I want to hand over a book I borrowed by scanning the book ISBN code to denote the book as available. **Story Points: 8**
+As a borrower, I want to hand over a book I borrowed by scanning the book ISBN code to denote the book as available, so that when returning the book, I correctly specify the book I am returning with only a small amount of effort. **Story Points: 8**
 
 **US 07.02.01:** 
-As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available.  **Story Points: 8**
+As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available, so that setting the correct book as available requires only a small amount of effort (scanning the ISBN).  **Story Points: 8**
 
 **US 08.01.01:** 
-As an owner, I want to optionally attach a photograph to a book of mine. **Story Points: 5**
+As an owner, I want to optionally attach a photograph to a book of mine, so that other users may view the condition the book is in. **Story Points: 5**
 
 **US 08.02.01:** 
-As an owner, I want to delete any attached photograph for a book of mine. **Story Points: 1**
+As an owner, I want to delete any attached photograph for a book of mine, so that I can change what photograph is presented, or remove misleading photographs. **Story Points: 1**
 
 **US 08.03.01:** 
-As an owner or borrower, I want to view any attached photograph for a book. **Story Points: 2**
+As an owner or borrower, I want to view any attached photograph for a book, so that I can see the condition of the book. **Story Points: 2**
 
 **US 09.01.01:** 
-As an owner, I want to specify a geo location on a map of where to receive a book when I accept a request on the book. **Story Points: 5**
+As an owner, I want to specify a geo location on a map of where to receive a book when I accept a request on the book, so that the borrower knows where to go in order to receive the book. **Story Points: 5**
 
 **US 09.02.01:** 
-As a borrower, I want to view the geo location of where to receive a book I will be borrowing.  **Story Points: 5**
+As a borrower, I want to view the geo location of where to receive a book I will be borrowing, so that I know where to go to obtain the book.  **Story Points: 5**
 
 ** *All story point values assigned according to the Fibonacci sequence.* **
 
