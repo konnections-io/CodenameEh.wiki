@@ -3,7 +3,7 @@ Welcome to the CodenameEh wiki!
 # Requirements Specification
 ### Books
 
-US 01.01.01  
+**US 01.01.01  **
 As an owner, I want to add a book in my books, each denoted with a clear, suitable description (at least title, author, and ISBN).
 
 US 01.02.01  
