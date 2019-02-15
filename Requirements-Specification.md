@@ -93,5 +93,5 @@ As a borrower, I want to view the geolocation of where to receive a book I will 
 **US 10.01.01:**  
 As an owner, I want to be able to view all of my books listed visually by picture instead of in another list form, so that I can more quickly associate the books I own with their entries in the application.
 
-
-
+**US :**
+As an owner, I want to be able to view suggested books depending on my previously borrowed books, so that I can find more books that would interest me.
