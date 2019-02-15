@@ -90,6 +90,8 @@ As an owner, I want to specify a geo location on a map of where to receive a boo
 **US 09.02.01:**  
 As a borrower, I want to view the geo location of where to receive a book I will be borrowing, so that I know where to go to obtain the book.
 
-**US 10.01.01:** Wow Feature
-As an owner, I want to be able to view my books visually by picture instead of in another list form, so that I can more quickly associate the books I own with their entries in the app.
+**US 10.01.01:**  
+As an owner, I want to be able to view all of my books listed visually by picture instead of in another list form, so that I can more quickly associate the books I own with their entries in the application.
+
+
 
