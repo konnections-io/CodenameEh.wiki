@@ -32,5 +32,6 @@
 | US 08.03.01 |      2      |      4       |
 | US 09.01.01 |      5      |      5       |
 | US 09.02.01 |      5      |      5       |
+| US 10.01.01 |      5      |      5       |
 
 ** All story point values assigned according to the Fibonacci sequence. **
