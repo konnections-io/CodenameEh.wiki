@@ -1,20 +1,33 @@
 Outlined below are a few UI mockups from our application.
-1. Login
+
+**Example Sequences**
+
+User opens app -> Login to profile -> Select book from booklist -> Accept borrow request
+
+User opens app -> Login to profile -> Click add button -> Enter/Scan ISBN -> Adds book to owned list
+
+User opens app -> Login to profile -> Searches for book by title -> Clicks on book from other user -> Request book
+
+**Login** - user can login with existing profile or create a new one
 
 ![](https://i.imgur.com/Ug8j0IO.png)
 
-2. Booklist
+**Booklist** - displays a list of the user's current books (owned/borrowed), add books to your collection with add button
 
 ![](https://i.imgur.com/4vmZJ0m.png)
 
-3. Book Details
+**Book Details** - displays details of a book (can request if not owned), shows borrow requests if owned
 
 ![](https://i.imgur.com/XzOFkCX.png)
 
-4. User Profile
+**User Profile** - displays user profile details, able to edit details from menu
 
-![](https://i.imgur.com/zsXkW7G.png)
+![](https://i.imgur.com/lZRXkFR.png)
 
-5. Search
+**Search** - used to search for books
 
 ![](https://i.imgur.com/yom9gc5.png)
+
+**Menu** - View notifications (requests, accepting, etc.), manage settings, view profile
+
+![](https://i.imgur.com/t3ePf3L.png)
