@@ -26,7 +26,7 @@ User opens app -> Login to profile -> Opens search menu -> Clicks suggestion -> 
 
 ![](https://i.imgur.com/lZRXkFR.png)
 
-**Search** - used to search for books
+**Search** - Search for books, also offers suggestions based on owned books/previous borrows
 
 ![](https://i.imgur.com/6jiIZTN.png)
 
