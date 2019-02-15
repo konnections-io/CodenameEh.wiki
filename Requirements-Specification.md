@@ -19,7 +19,7 @@ As an owner, I want to view a list of all my books, filtered by status so I can 
 As an owner, I want to view and edit a book description in my books so I can look at and make edits to the book description if I need to.
 
 **US 01.07.01:**  
-As an owner, I want to delete a book in my books in case I loose the book or it gets damaged, or any other reason I no longer own it.
+As an owner, I want to delete a book in my books in case I lose the book, it gets damaged, or any other reason why I no longer own it.
 
 **US 02.01.01:**  
 As an owner or borrower, I want a profile with a unique username and my contact information so that I can be easily recognized and contacted.
@@ -85,10 +85,10 @@ As an owner, I want to delete any attached photograph for a book of mine, so tha
 As an owner or borrower, I want to view any attached photograph for a book, so that I can see the condition of the book. 
 
 **US 09.01.01:**  
-As an owner, I want to specify a geo location on a map of where to receive a book when I accept a request on the book, so that the borrower knows where to go in order to receive the book.
+As an owner, I want to specify a geolocation on a map of where to receive a book when I accept a request on the book, so that the borrower knows where to go in order to receive the book.
 
 **US 09.02.01:**  
-As a borrower, I want to view the geo location of where to receive a book I will be borrowing, so that I know where to go to obtain the book.
+As a borrower, I want to view the geolocation of where to receive a book I will be borrowing, so that I know where to go to obtain the book.
 
 **US 10.01.01:**  
 As an owner, I want to be able to view all of my books listed visually by picture instead of in another list form, so that I can more quickly associate the books I own with their entries in the application.
