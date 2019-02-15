@@ -2,8 +2,7 @@
 
     User: Contains a unique username and contact information, can be an Owner as well as a Borrower 
 
-    Owner: Can possess multiple Book objects for a Borrower to borrow from. Can view and manage each possessed Book's 
-details
+    Owner: Can possess multiple Book objects for a Borrower to borrow from. Can view and manage each possessed Book's details
 
     Borrower: Can request and keep track of multiple Book objects taken from Owners
 
