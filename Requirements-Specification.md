@@ -1,4 +1,4 @@
-**Initial User Stories**
+**User Stories**
 
 **US 01.01.01:**  
 As an owner, I want to add a book in my books, each denoted with a clear, suitable description (at least title, author, and ISBN) so that I can keep track of all of my books without getting them confused.
