@@ -1,12 +1,22 @@
 **Terminology**
+
     User: Contains a unique username and contact information, can be an Owner as well as a Borrower 
-    Owner: Can possess multiple Book objects for a Borrower to borrow from. Can view and manage each possessed Book's details
+
+    Owner: Can possess multiple Book objects for a Borrower to borrow from. Can view and manage each possessed Book's 
+details
+
     Borrower: Can request and keep track of multiple Book objects taken from Owners
+
     Book: Contains information about a book, such as title, author, and unique ISBN. Can have an optional picture assigned to it. Has a status of available, requested, accepted, or borrowed.
+
     ISBN: International Standard Book Number, intended to be a unique book identifier for any book
+
 **References**
+
     google.com (Defining ISBN)
+
     Project specifications (Defining User, Owner, Borrower, Book)
+
 **License**
 
     Copyright 2019 Team04 CMPUT301 University of Alberta
