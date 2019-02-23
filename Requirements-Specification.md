@@ -93,6 +93,8 @@ As a borrower, I want to view the geolocation of where to receive a book I will 
 **US 10.01.01:**  
 As a borrower, when I open the search menu to search for books, I want suggestions of books based on similar authors or previous search terms that I haven't borrowed before based on input from when I registered and when I last searched up other books to borrow, so that I can find closely related new books that I might find interesting to borrow.
 
+**Use Cases**  
+
 **UC 10.01.01.1**  
 User has been using the app for a few weeks.  User logs in, and goes to search for books to borrow.  The app opens the search UI and has some suggestions displayed with similar genre and author to previous borrows that the user made and which are available for borrow nearby.  User selects one of them, and the app brings the user to a description of the book with the option to request a borrow.
 
