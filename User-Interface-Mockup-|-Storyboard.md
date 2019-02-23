@@ -32,7 +32,7 @@ User opens app -> Login to profile -> Opens search menu -> Clicks suggestion -> 
 
 **Menu** - Side bar. View notifications (requests, accepting, etc.), manage settings, view profile.
 
-![](https://imgur.com/MpN2QUI)
+![](https://imgur.com/MpN2QUI.png)
 
 **Scan** - UI for scanning book ISBN, can be used to request, borrow, add, etc.
 
