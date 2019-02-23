@@ -26,11 +26,11 @@ User opens app -> Login to profile -> Opens search menu -> Clicks suggestion -> 
 
 ![](https://i.imgur.com/lZRXkFR.png)
 
-**Search** - Search for books, also offers suggestions based on owned books/previous borrows. Comes from the Book list UI. Can search keywords in the search bar or select suggestions for a list of books to be viewed. Each book contains its description, and the user in possession of the book.
+**Search books** - Search for books, also offers suggestions based on owned books/previous borrows. Comes from the Book list UI. Can search keywords in the search bar or select suggestions for a list of books to be viewed. Each book contains its description, and the user in possession of the book. Only contains books not currently accepted or borrowed. Each book displayed leads user to Book Details UI.
 
 ![](https://i.imgur.com/6jiIZTN.png)
 
-**Menu** - Side bar. View notifications (requests, accepting, etc.), manage settings, view profile, search profiles, edit profile, move to the scan UI, and logout, pressing the correspondingly labeled button. Comes from the book list UI via a button press.
+**Menu** - Side bar. View notifications UI (requests, accepting, etc.), view profile UI, search profiles UI, go to edit profile UI, move to the scan UI, and logout, pressing the correspondingly labeled button. Comes from the book list UI via a button press. Notifications may have a number beside the name describing how many notifications have appeared since last checking the notifications UI. Logout takes user to Login UI.
 
 ![](https://imgur.com/xz6jAIV.png)
 
