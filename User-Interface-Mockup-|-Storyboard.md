@@ -38,3 +38,11 @@ User opens app -> Login to profile -> Opens search menu -> Clicks suggestion -> 
 
 ![](https://i.imgur.com/bob8Zzj.png)
 
+**Notifications** - UI for viewing notifications, including if someone accepted user's request or if someone requests user's book. Can accept or decline request, with accepting taking user to specify geo-location UI
+
+![](https://imgur.com/T36dcJM.png)
+
+**Geo-location specifier** - UI for specifying geo-location with additional details to pickup book for the requester. Send button sends the information to the other user's notifications
+
+![](https://imgur.com/afw1dXv.png)
+
