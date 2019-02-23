@@ -37,3 +37,6 @@ User opens app -> Login to profile -> Opens search menu -> Clicks suggestion -> 
 **Scan** - UI for scanning book ISBN, can be used to request, borrow, add, etc.
 
 ![](https://i.imgur.com/bob8Zzj.png)
+
+
+![](https://imgur.com/2DPY7is)
