@@ -39,4 +39,4 @@ User opens app -> Login to profile -> Opens search menu -> Clicks suggestion -> 
 ![](https://i.imgur.com/bob8Zzj.png)
 
 
-![](https://imgur.com/2DPY7is)
+![](https://imgur.com/2DPY7is.png)
