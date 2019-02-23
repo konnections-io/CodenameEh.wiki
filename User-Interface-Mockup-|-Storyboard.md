@@ -14,7 +14,7 @@ User opens app -> Login to profile -> Opens search menu -> Clicks suggestion -> 
 
 ![](https://i.imgur.com/Ug8j0IO.png)
 
-**Booklist** - displays a list of the user's current books (owned/borrowed), add books to your collection with add button. Comes from the Login UI.
+**Booklist** - displays a list of the user's current books (owned/borrowed), add books to your collection with add button. Comes from the Login UI. Can press the search icon to go to the search UI, the menu button to go to the Main Menu UI. The "All" tab contains book information of all books owned and borrowed in a list, "owned" tab for all currently owned books, "borrowed" tab for access to the borrowed UI. The lists contain the book title, optional photo, and description of each book listed.
 
 ![](https://i.imgur.com/4vmZJ0m.png)
 
@@ -22,19 +22,19 @@ User opens app -> Login to profile -> Opens search menu -> Clicks suggestion -> 
 
 ![](https://imgur.com/C8TE0PP.png)
 
-**User Profile** - displays user profile details, able to edit details from menu. Comes from the Main Menu UI.
+**User Profile** - displays user profile details, able to edit details from Main Menu UI. Comes from the Main Menu UI.
 
 ![](https://i.imgur.com/lZRXkFR.png)
 
-**Search** - Search for books, also offers suggestions based on owned books/previous borrows. Comes from the Book list UI.
+**Search** - Search for books, also offers suggestions based on owned books/previous borrows. Comes from the Book list UI. Can search keywords in the search bar or select suggestions for a list of books to be viewed. Each book contains its description, and the user in possession of the book.
 
 ![](https://i.imgur.com/6jiIZTN.png)
 
-**Menu** - Side bar. View notifications (requests, accepting, etc.), manage settings, view profile, search profiles, edit profile, move to the scan UI, and logout. Comes from the book list UI.
+**Menu** - Side bar. View notifications (requests, accepting, etc.), manage settings, view profile, search profiles, edit profile, move to the scan UI, and logout, pressing the correspondingly labeled button. Comes from the book list UI via a button press.
 
 ![](https://imgur.com/xz6jAIV.png)
 
-**Scan** - UI for scanning book ISBN, can be used to request, borrow, add, etc. Comes from Main Menu UI and Managing UI.
+**Scan** - UI for scanning book ISBN, can be used to request, borrow, add, etc. Comes from either Main Menu UI or Managing UI.
 
 ![](https://i.imgur.com/bob8Zzj.png)
 
