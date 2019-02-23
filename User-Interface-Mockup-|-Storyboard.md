@@ -30,13 +30,11 @@ User opens app -> Login to profile -> Opens search menu -> Clicks suggestion -> 
 
 ![](https://i.imgur.com/6jiIZTN.png)
 
-**Menu** - View notifications (requests, accepting, etc.), manage settings, view profile
+**Menu** - Side bar. View notifications (requests, accepting, etc.), manage settings, view profile.
 
-![](https://i.imgur.com/t3ePf3L.png)
+![](https://imgur.com/MpN2QUI)
 
 **Scan** - UI for scanning book ISBN, can be used to request, borrow, add, etc.
 
 ![](https://i.imgur.com/bob8Zzj.png)
 
-
-![](https://imgur.com/2DPY7is.png)
