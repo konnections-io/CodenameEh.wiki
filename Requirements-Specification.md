@@ -96,10 +96,10 @@ As a borrower, when I open the search menu to search for books, I want suggestio
 **WOW Factor Use Cases**  
 
 **UC 10.01.01.1**  
-User has been using the app for a few weeks.  User logs in, and goes to search for books to borrow.  The app opens the search UI and has some suggestions displayed with similar genre and author to previous borrows that the user made.  User selects one of them, and the app brings the user to a description of the book with the option to request a borrow.
+User has been using the app for some time.  User logs in, and goes to search for books to borrow.  The app opens the search UI and has some suggestions displayed with similar genre and author to previous borrows that the user made.  User selects one of them, and the app brings the user to a description of the book with the option to request a borrow.
 
 **UC 10.01.01.2**  
-User has been using the app for a few weeks.  User logs in, and goes to search for books to borrow.  The app opens the search UI and has some suggestions displayed with similar genre and author to previous borrows that the user made.  Instead, the user enters some search terms and the search displays books available for borrow best matching those terms.
+User has been using the app for some time.  User logs in, and goes to search for books to borrow.  The app opens the search UI and has some suggestions displayed with similar genre and author to previous borrows that the user made.  Instead, the user enters some search terms and the search displays books available for borrow best matching those terms.
 
 **UC 10.01.01.3**  
 A new user logs into the app after making their account.  They go to search for a new book to borrow, and the app opens the search UI.  Some suggestions are displayed based off popular books that are available nearby for borrow.  User selects one of them, and the app brings the user to a description of the book with the option to request a borrow.
