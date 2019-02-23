@@ -1,0 +1,1 @@
+Small instances of Storyboards are posted here, each Storyboard contains a few important user stories each to be combined to complete all user requirements and stories.
