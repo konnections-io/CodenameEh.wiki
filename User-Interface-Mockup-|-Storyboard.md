@@ -18,9 +18,9 @@ User opens app -> Login to profile -> Opens search menu -> Clicks suggestion -> 
 
 ![](https://i.imgur.com/4vmZJ0m.png)
 
-**Book Description** - displays details of a selected Book (photograph if assigned, book author, book title, ISBN, other optional information), as well as who currently has this book in their possession. Comes from Borrowing UI and Booklist UI. Depending on how the user is viewing this UI, different buttons are accessible; if the user is in possession of the book and owns the book, they may press the edit button to edit the details of their book. If the user is viewing another user's book, they may press the Request book button to send a request to that user's notifications.
+**Book Description** - displays details of a selected Book (photograph if assigned, book author, book title, ISBN, other optional information), as well as who currently has this book in their possession. Comes from Borrowing UI and Booklist UI. Depending on how the user is viewing this UI, different buttons are accessible; if the user is in possession of the book and owns the book, they may press the edit button to edit the details of their book. If the user is viewing another user's book, they may press the Request book button to send a request to that user's notifications. Only the owner can see the text "Requested by following users:" which is followed by a list of all users currently requesting the book.
 
-![](https://imgur.com/C8TE0PP.png)
+![](https://imgur.com/hDQzmLw.png)
 
 **User Profile** - displays user profile details, able to edit details from Main Menu UI. Comes from the Main Menu UI.
 
