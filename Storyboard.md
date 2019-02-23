@@ -1,9 +1,9 @@
 Small instances of Storyboards are posted here, each Storyboard contains a few important user stories each to be combined to complete all user requirements and stories.
 
-##**Storyboard 1**##
+##Storyboard 1##
 ![](https://imgur.com/9hvf9F2.png)
 
-##**Storyboard 2**##
+##Storyboard 2##
 ![](https://imgur.com/Cb5net1.png)
 
 ##**Storyboard 3**##
