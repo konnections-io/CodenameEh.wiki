@@ -18,7 +18,7 @@ User opens app -> Login to profile -> Opens search menu -> Clicks suggestion -> 
 
 ![](https://i.imgur.com/4vmZJ0m.png)
 
-**Book Details** - displays details of a selected Book (photograph if assigned, book author, book title, ISBN, other optional information), as well as who currently has this book in their possession. Comes from Borrowing UI and Booklist UI. Depending on how the user is viewing this UI, different buttons are accessible; if the user is in possession of the book and owns the book, they may press the edit button to edit the details of their book. If the user is viewing another user's book, they may press the Request book button to send a request to that user's notifications.
+**Book Description** - displays details of a selected Book (photograph if assigned, book author, book title, ISBN, other optional information), as well as who currently has this book in their possession. Comes from Borrowing UI and Booklist UI. Depending on how the user is viewing this UI, different buttons are accessible; if the user is in possession of the book and owns the book, they may press the edit button to edit the details of their book. If the user is viewing another user's book, they may press the Request book button to send a request to that user's notifications.
 
 ![](https://imgur.com/C8TE0PP.png)
 
@@ -26,7 +26,7 @@ User opens app -> Login to profile -> Opens search menu -> Clicks suggestion -> 
 
 ![](https://i.imgur.com/lZRXkFR.png)
 
-**Search books** - Search for books, also offers suggestions based on owned books/previous borrows. Comes from the Book list UI. Can search keywords in the search bar or select suggestions for a list of books to be viewed. Each book contains its description, and the user in possession of the book. Only contains books not currently accepted or borrowed. Each book displayed leads user to Book Details UI.
+**Search books** - Search for books, also offers suggestions based on owned books/previous borrows. Comes from the Book list UI. Can search keywords in the search bar or select suggestions for a list of books to be viewed. Each book contains its description, and the user in possession of the book. Only contains books not currently accepted or borrowed. Each book displayed leads user to Book Description UI.
 
 ![](https://i.imgur.com/6jiIZTN.png)
 
