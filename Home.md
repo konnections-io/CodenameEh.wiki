@@ -1,3 +1,3 @@
 Welcome to the CodenameEh wiki!
 
-![This is our initial UML class diagram depicting the Book Lending App](https://i.imgur.com/PMFr5f9.png)
+![Oops, it would seem the image is missing. Please contact a member of the team to fix this issue.](https://i.imgur.com/NploIAl.png)
