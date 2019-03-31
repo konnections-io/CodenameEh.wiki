@@ -91,7 +91,7 @@ As an owner, I want to specify a geolocation on a map of where to receive a book
 As a borrower, I want to view the geolocation of where to receive a book I will be borrowing, so that I know where to go to obtain the book.
 
 **US 10.01.01:**  
-As a borrower, when I open the main page after login, I want suggestions of books based on similar authors or previous search terms that I haven't borrowed before based on input from my account, so that I can find closely related new books that I might find interesting to borrow.
+As a borrower, when I open the main page after login, I want suggestions of books that I haven't borrowed before based on input from my account, so that I can find closely related new books that I might find interesting to borrow.
 
 **WOW Factor Use Cases**  
 
