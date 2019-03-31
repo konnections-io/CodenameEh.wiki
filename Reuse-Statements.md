@@ -10,3 +10,6 @@ Cole Boytinck:
 Daniel Shim:
 - In SearchBookActivity, code from the firebase website was used for retrieving a list of all books
 - In SearchBookActivity, code from University of Alberta's CMPUT 301 labs LonelyTwitter was used as reference for creating an updating ListView
+
+Brian Qi:
+- In GeolocationActivity, we use Google APIs to generate a key used for a Mapview in order to specify a location to exchange. Uses Maps SDK for Android.
